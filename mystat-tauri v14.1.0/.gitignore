@@ -1,0 +1,17 @@
+# Rust / Tauri
+src-tauri/target/
+src-tauri/gen/
+
+# Бинарники
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Настройки IDE и системы
+.idea/
+.vscode/
+.DS_Store
+
+# Локальные данные приложения (на всякий случай, если кто-то соберёт их в дерево проекта)
+prefs.json

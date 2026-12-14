@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Базовая палитра: глубокий графит, лавандово-фиолетовые акценты. -->
+    <color name="bg">#0E1017</color>
+    <color name="surface">#161923</color>
+    <color name="surface_alt">#12141C</color>
+    <color name="border">#252A3A</color>
+
+    <color name="accent">#9B87F5</color>
+    <color name="accent_deep">#7E69AB</color>
+    <color name="accent_pressed">#6B58A0</color>
+
+    <color name="text_primary">#F1F3F9</color>
+    <color name="text_secondary">#949AB1</color>
+
+    <color name="danger">#B5546A</color>
+    <color name="danger_pressed">#9B4759</color>
+
+    <!-- Цвета оценок на экране экзаменов: 5 — зелёный, 4 — синий, 3 — оранжевый.
+         Для оценки 2 используется danger. -->
+    <color name="mark_excellent">#6FCF97</color>
+    <color name="mark_good">#7FB3F5</color>
+    <color name="mark_satisfactory">#E0A458</color>
+
+    <color name="transparent">#00000000</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
